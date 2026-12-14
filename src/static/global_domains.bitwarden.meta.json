@@ -1,6 +1,7 @@
 {
   "source": "https://github.com/bitwarden/server",
   "ref": "main",
+  "generatedAt": "2026-12-14T21:00:13.421Z",
   "rulesCount": 22,
   "domainsCount": 186,
   "sourceFiles": [
